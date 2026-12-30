@@ -5,7 +5,7 @@
 **Tu contenido, tus proyectos y tus pendientes en un solo lugar.**<br>
 Tú lo usas desde la web. Tus asistentes ayudan, con los permisos que tú les das.
 
-[Empezar a construirlo](docs/etapas.md) · [Cómo está hecho](docs/arquitectura.md) · [Seguridad](docs/seguridad.md)
+[Empezar a construirlo](docs/etapas.md) · [Pedírselo a tu IA](docs/pedirselo-a-tu-ia.md) · [Cómo está hecho](docs/arquitectura.md) · [Seguridad](docs/seguridad.md)
 
 <img src="assets/panel.svg" alt="Inicio del panel: pendientes de hoy, lo que viene, espacios, una solicitud por aprobar y la actividad de los agentes" width="100%">
 
@@ -50,11 +50,13 @@ calendario.
 ## Constrúyelo a tu manera
 
 Este repositorio es una **guía**, no una app para instalar. Avanzas por etapas y te
-quedas solo con las partes que quieras.
+quedas solo con las partes que quieras. Puedes pedírselo a Claude o Codex con mensajes
+listos para copiar.
 
 | Lee esto | Para |
 |---|---|
 | **[Etapas](docs/etapas.md)** | Construirlo paso a paso, con listas para marcar |
+| **[Pídeselo a tu IA](docs/pedirselo-a-tu-ia.md)** | Copiar qué decirle a Claude o Codex en cada etapa |
 | **[Arquitectura y datos](docs/arquitectura.md)** | Entender las piezas y copiar los ejemplos |
 | **[Seguridad](docs/seguridad.md)** | Revisarlo antes de abrirlo a internet o publicarlo |
 

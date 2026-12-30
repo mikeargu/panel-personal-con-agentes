@@ -5,6 +5,9 @@
 El orden para construirlo, con listas para marcar. Las etapas 1 a 5 ya dan un
 panel útil; las demás se agregan cuando hagan falta.
 
+¿Lo vas a construir con Claude o Codex? Aquí están los
+[mensajes para cada etapa](pedirselo-a-tu-ia.md).
+
 > Los nombres de variables, tablas, rutas y herramientas son ejemplos inventados.
 > Los límites los eliges tú.
 
